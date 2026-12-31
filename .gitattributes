@@ -1,3 +1,5 @@
 # 생성 마커는 Windows 체크아웃에서도 LF를 유지한다.
 .agents/skills/_GENERATED.md text eol=lf
 .codex/skills/_GENERATED.md text eol=lf
+# 셸 스크립트가 CRLF 로 체크아웃되면 bash 가 실행하지 못한다.
+*.sh text eol=lf
